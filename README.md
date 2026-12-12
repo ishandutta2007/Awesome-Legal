@@ -61,6 +61,7 @@ Tools listed here emphasize **agentic capabilities** (reasoning loops, tool use,
 | **[GC AI](https://www.gcai.com/)** | 🏢 Workspace tailored for corporate legal departments and in-house counsel. | (Independent) | ❌ No | $500/seat/mo |
 | **[Kira Systems](https://www.kirasystems.com/)** | 🧠 Contract intelligence platform with AI clause extraction (by Litera). | (Independent) | ❌ No | Quote-based |
 | **[Court Rules](https://www.courtrules.app/)** | Free reference for U.S. federal court rules, local rules, judge standing orders and court holidays, with a deadline calculator, a public API and an MCP server. | (Independent) | ✅ Free | Free |
+| **[MCPMails](https://mcpmails.com/physical)** | Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and Agent Skills for dispatching real physical USPS Certified Mail with Electronic Return Receipt ($12.99), First-Class legal notices (from $1.87), and MICR checks via Stripe or HTTP x402 Base USDC. | (Independent) | ✅ Free quotes/routing | Pay-per-piece from $1.49 |
 
 ---
 
