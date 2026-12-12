@@ -61,6 +61,7 @@ Tools listed here emphasize **agentic capabilities** (reasoning loops, tool use,
 | **[GC AI](https://www.gcai.com/)** | 🏢 Workspace tailored for corporate legal departments and in-house counsel. | (Independent) | ❌ No | $500/seat/mo |
 | **[Kira Systems](https://www.kirasystems.com/)** | 🧠 Contract intelligence platform with AI clause extraction (by Litera). | (Independent) | ❌ No | Quote-based |
 | **[Court Rules](https://www.courtrules.app/)** | Free reference for U.S. federal court rules, local rules, judge standing orders and court holidays, with a deadline calculator, a public API and an MCP server. | (Independent) | ✅ Free | Free |
+| **[MyLastWill](https://mylastwill.org/)** | Free nonprofit U.S. estate-planning platform and hosted Streamable HTTP MCP server (`https://mylastwill.org/mcp`, 15 tools) for wills, codicils, 50-state probate/intestacy rules, estate tax estimation, and charitable bequest wording. | (Independent) | ✅ Free | Free |
 
 ---
 
