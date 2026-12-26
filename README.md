@@ -61,6 +61,7 @@ Tools listed here emphasize **agentic capabilities** (reasoning loops, tool use,
 | **[GC AI](https://www.gcai.com/)** | 🏢 Workspace tailored for corporate legal departments and in-house counsel. | (Independent) | ❌ No | $500/seat/mo |
 | **[Kira Systems](https://www.kirasystems.com/)** | 🧠 Contract intelligence platform with AI clause extraction (by Litera). | (Independent) | ❌ No | Quote-based |
 | **[Court Rules](https://www.courtrules.app/)** | Free reference for U.S. federal court rules, local rules, judge standing orders and court holidays, with a deadline calculator, a public API and an MCP server. | (Independent) | ✅ Free | Free |
+| **[ExhibitView Legaltech Intelligence](https://mcp.exhibitview.net/)** | Free, read-only data on legaltech funding rounds, acquisitions, investors and legal conferences, with a source link on every record. Served as a hosted MCP server and a public REST API, no sign-in. | (Independent) | ✅ Free | Free |
 
 ---
 
