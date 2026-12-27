@@ -61,6 +61,7 @@ Tools listed here emphasize **agentic capabilities** (reasoning loops, tool use,
 | **[GC AI](https://www.gcai.com/)** | 🏢 Workspace tailored for corporate legal departments and in-house counsel. | (Independent) | ❌ No | $500/seat/mo |
 | **[Kira Systems](https://www.kirasystems.com/)** | 🧠 Contract intelligence platform with AI clause extraction (by Litera). | (Independent) | ❌ No | Quote-based |
 | **[Court Rules](https://www.courtrules.app/)** | Free reference for U.S. federal court rules, local rules, judge standing orders and court holidays, with a deadline calculator, a public API and an MCP server. | (Independent) | ✅ Free | Free |
+| **[IPtorch](https://iptorch.com/)** | Mechanical patent prior-art search and element-by-element claim charts across US grants (1976+) and EP publications (1978+) with verbatim quoted passages and free MCP access (`https://iptorch.com/mcp/open`). | Bootstrapped | ✅ Yes ($30 starter credit, free MCP) | $0.60-$22+/run (pay-per-run) |
 
 ---
 
