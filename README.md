@@ -75,6 +75,7 @@ Tools listed here emphasize **agentic capabilities** (reasoning loops, tool use,
 | **[AiLegalAgent](https://github.com/BTheCoderr/AiLegalAgent)** | 👨‍👩‍👧 OpenAI-powered agent for custody and criminal law case workflows. | OpenAI | - | [Link](https://github.com/BTheCoderr/AiLegalAgent) |
 | **[ai-legal-agent](https://github.com/aepel/ai-legal-agent)** | 🛠️ Flexible LangChain-based agent for research and advisory. | LangChain | - | [Link](https://github.com/aepel/ai-legal-agent) |
 | **[LawAgent](https://github.com/AI-Hub-Admin/LawAgent)** | ⭐ Curated awesome list of legal AI agents and resources. | - | - | [Link](https://github.com/AI-Hub-Admin/LawAgent) |
+| **[yurzashchitasvo-skill](https://github.com/yurzashchitasvo/yurzashchitasvo-skill)** | 🇷🇺 Agent skill for answering questions on Russian military and veterans' benefits from source-cited reference cards. | Markdown, Agent Skills | Apache-2.0 / CC BY 4.0 | [Link](https://github.com/yurzashchitasvo/yurzashchitasvo-skill) |
 
 ### 🛠️ Frameworks Commonly Used for Legal Agents
 General agent frameworks (LangGraph, Auto-GPT forks, CrewAI, etc.) are frequently adapted for legal use via custom RAG on case law/contracts. See the [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) repo for legal-specific examples and templates.
